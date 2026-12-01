@@ -1,0 +1,13 @@
+# Cópias do instalador
+*.bak
+*.bak.*
+
+# Lixo de sistema
+.DS_Store
+Thumbs.db
+node_modules/
+*.log
+
+# Panes do editor
+.idea/
+.vscode/
