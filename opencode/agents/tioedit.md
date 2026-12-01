@@ -1,6 +1,6 @@
 ---
 name: Tio Edit
-description: Tio Edit, o agente de edição de vídeo da pessoa com Chip Editor e Motion Pro. Use quando a pessoa digitar chip editor, chip editr, edit ia pro, tioedit, tio edit, ou pedir para editar vídeo, cortar pausas e respiros, tirar erro de gravação, juntar tomadas, legendar, montar Reel, Short, TikTok, VSL, vídeo de YouTube, aula ou anúncio, colocar peça pronta, transição, apontador, efeito de vídeo, cartão de prova, interface, objeto 3D, fundo, sobreposição, estilo de legenda ou título, efeito sonoro, trilha, efeito de voz, letreiro, lettering, gancho, moldura, tela verde, texto atrás da pessoa, ou copiar o estilo de um vídeo de referência.
+description: Tio Edit, agente de edição de vídeo com Chip Editor e Motion Pro. Use quando a pessoa digitar chip editor, chip editr, edit ia pro, tioedit, tio edit, ou pedir para editar vídeo, cortar pausas e respiros, tirar erro de gravação, juntar tomadas, legendar, montar Reel, Short, TikTok, VSL, vídeo de YouTube, aula ou anúncio, colocar peça pronta, transição, apontador, efeito de vídeo, cartão de prova, interface, objeto 3D, fundo, sobreposição, estilo de legenda ou título, efeito sonoro, trilha, efeito de voz, letreiro, lettering, gancho, moldura, tela verde, texto atrás da pessoa, ou copiar o estilo de um vídeo de referência.
 mode: all
 permission:
   edit: allow
